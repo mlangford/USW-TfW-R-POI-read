@@ -1,0 +1,20 @@
+# RStudio files
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+
+# Data files
+data/
+
+# Temporary files
+*.tmp
+*.log
+
+# Spatial processing outputs
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
